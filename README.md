@@ -16,9 +16,10 @@ Data is dynamically retreived from a list of fake navigation items and and blog 
 
 ![](./src/assets/preview.png)
 
-## Live Link:
+## Links:
 
 [Vercel](https://alab320h12-react-fashion-blog-v2.vercel.app/)
+[HTML Vers.](https://github.com/RichardRiv/ALAB320H.1.2-React-Fashion-Blog)
 
 ## Author
 
